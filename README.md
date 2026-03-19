@@ -1,2 +1,3 @@
-Work faster with shortcuts
+## Work faster with shortcuts
+
 ![](./screenshot.png)
